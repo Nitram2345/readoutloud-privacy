@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ReadOutLoud</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            background: #fff;
+        }
+        h1 { color: #1a1a1a; border-bottom: 2px solid #4a90d9; padding-bottom: 10px; }
+        h2 { color: #2c3e50; margin-top: 30px; }
+        .effective-date { color: #666; font-size: 0.9em; margin-bottom: 30px; }
+        .section { margin-bottom: 25px; }
+        ul { margin-top: 10px; }
+        li { margin-bottom: 8px; }
+        .contact { background: #f5f5f5; padding: 15px; border-radius: 8px; margin-top: 30px; }
+        footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #666; font-size: 0.85em; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for ReadOutLoud</h1>
+    <p class="effective-date"><strong>Last updated:</strong> August 23, 2026</p>
+
+    <div class="section">
+        <h2>Introduction</h2>
+        <p>ReadOutLoud is an Android application that reads documents aloud using text-to-speech. It supports PDF, DOCX, EPUB, ODT and HTML files, and it can also read the content of a web page you open or share with it. This Privacy Policy explains how the app handles your data.</p>
+    </div>
+
+    <div class="section">
+        <h2>Data Collection</h2>
+        <p><strong>ReadOutLoud collects no personal data. There is no user account, no analytics, no advertising, and no tracking of any kind.</strong></p>
+        <p>The developer operates no servers. Nothing you read, open or configure is sent to the developer, and no usage data is recorded anywhere.</p>
+        <p>The app does, however, make network requests to third parties in three clearly defined situations: to download speech voices, to download pronunciation data, and to fetch a web page you asked it to read. These are described in detail under <a href="#network">Network Connections</a>. Any server contacted this way necessarily sees your IP address, as is the case for every request your device makes on the internet.</p>
+    </div>
+
+    <div class="section" id="network">
+        <h2>Network Connections</h2>
+        <p>ReadOutLoud contacts the following hosts, and no others:</p>
+        <ul>
+            <li><strong>huggingface.co</strong> — When you open the voice selection, the app fetches the catalogue of available Piper voices from <code>huggingface.co/rhasspy/piper-voices</code>. When you choose a voice, its model file and configuration are downloaded from the same repository. This happens only on your explicit action. No information about you or your documents is included in these requests.</li>
+            <li><strong>github.com</strong> — The first time a Piper voice is used, the app downloads the espeak-ng pronunciation data from the <code>k2-fsa/sherpa-onnx</code> release assets. This is a one-time download.</li>
+            <li><strong>Web pages you choose to read</strong> — If you open a link with ReadOutLoud, share a link to it, or enter a URL, the app requests that page directly from the site in question in order to extract its text. The request goes straight from your device to that site; it is not routed through any intermediary. The app follows HTTP redirects and one page-level redirect, sends the user agent <code>Mozilla/5.0 (Android) ReadOutLoud</code>, and does not store or send cookies. Only pages you explicitly ask for are fetched.</li>
+        </ul>
+        <p>Requests to these hosts are subject to the privacy policies of their respective operators. ReadOutLoud has no influence over how they handle the request data they receive.</p>
+        <p>Apart from these cases, the app makes no network requests. In particular, it never uploads your documents or their contents.</p>
+    </div>
+
+    <div class="section">
+        <h2>Local Data Storage</h2>
+        <p>The following data is stored <strong>on your device</strong>:</p>
+        <ul>
+            <li><strong>Documents:</strong> Your files are accessed from local or cloud storage through Android's Storage Access Framework and processed on the device. The app does not upload or copy your documents anywhere.</li>
+            <li><strong>Reading position:</strong> The last read position is saved so you can resume where you left off.</li>
+            <li><strong>Settings:</strong> Speech rate, volume, audio output selection, interface language and the selected voice.</li>
+            <li><strong>Voice models:</strong> Piper voices you download are stored in the app's private directory. Depending on the voice, these files are between roughly 20 and 110 MB. Deleting a voice in the app removes the file.</li>
+            <li><strong>Temporary cache:</strong> PDF files may be cached briefly for rendering.</li>
+        </ul>
+        <p>All of this is removed when you uninstall the app.</p>
+    </div>
+
+    <div class="section">
+        <h2>Android Backup</h2>
+        <p>Android's own backup mechanism copies app settings into your personal Google account, where they are used to restore your preferences on a new device. For ReadOutLoud this covers reading position, speech rate, volume, interface language and voice selection. This backup belongs to you and is not accessible to the developer.</p>
+        <p>Two things are deliberately excluded from it: the downloaded voice models, because they are large and can simply be downloaded again, and the reference to the document you last opened, because that reference is only valid on the device that created it and would serve no purpose elsewhere.</p>
+        <p>You can disable Android backup entirely in your device settings.</p>
+    </div>
+
+    <div class="section">
+        <h2>Permissions</h2>
+        <p>This app requests the following Android permissions:</p>
+        <ul>
+            <li><strong>Internet:</strong> To download voices and pronunciation data, and to fetch web pages you ask the app to read. See <a href="#network">Network Connections</a>.</li>
+            <li><strong>Read External Storage (Android 12L and older):</strong> To access documents stored on your device. On newer versions this permission is neither requested nor needed.</li>
+            <li><strong>Foreground Service:</strong> To continue reading aloud when the app is in the background or the screen is locked.</li>
+            <li><strong>Foreground Service Media Playback:</strong> To show playback controls in the notification area and on the lock screen.</li>
+            <li><strong>Post Notifications:</strong> To display that playback notification, which Android requires for a foreground service from Android 13 on.</li>
+        </ul>
+        <p><strong>Note:</strong> The app uses Android's Storage Access Framework, which gives you full control over which files it may open. It cannot reach files you have not explicitly selected.</p>
+    </div>
+
+    <div class="section">
+        <h2>Text-to-Speech</h2>
+        <p>ReadOutLoud can speak using either of two engines.</p>
+        <ul>
+            <li><strong>Piper (built in):</strong> A neural speech synthesiser that runs entirely on your device. Once a voice has been downloaded, speaking requires no network connection at all, and the text of your documents never leaves the device.</li>
+            <li><strong>The Android system TTS engine:</strong> The speech engine installed on your device, for example Google Text-to-Speech or your manufacturer's. When this engine is selected, the text to be spoken is handed to that system service. Such engines may process text on their own servers or download language packs, depending on the engine and its configuration.</li>
+        </ul>
+        <p>ReadOutLoud has no control over how a system TTS engine handles the text it receives. If this matters to you, use a Piper voice, or review the privacy policy of your TTS provider.</p>
+    </div>
+
+    <div class="section">
+        <h2>Third-Party Services</h2>
+        <p>This app integrates no analytics, advertising or tracking services. Specifically:</p>
+        <ul>
+            <li>No Google Analytics</li>
+            <li>No Firebase Analytics or Crashlytics</li>
+            <li>No advertising SDKs</li>
+            <li>No social media integrations</li>
+        </ul>
+        <p>The only third-party hosts the app contacts are those listed under <a href="#network">Network Connections</a>.</p>
+    </div>
+
+    <div class="section">
+        <h2>Children's Privacy</h2>
+        <p>This app does not knowingly collect personal information from children under 13. Since it collects no personal data at all, this is not a concern.</p>
+    </div>
+
+    <div class="section">
+        <h2>Changes to This Policy</h2>
+        <p>This Privacy Policy may be updated from time to time. Any updated version will be published on this page with a new date at the top, and takes effect on publication. As the app has no way of contacting you, please check this page if you want to stay informed.</p>
+    </div>
+
+    <div class="section">
+        <h2>Contact</h2>
+        <p>Questions about this Privacy Policy can be directed to the developer contact address shown on the app's Google Play store page.</p>
+    </div>
+
+    <footer>
+        <p>This Privacy Policy is compliant with Google Play Developer Policies and applicable data protection regulations.</p>
+    </footer>
+</body>
+</html>

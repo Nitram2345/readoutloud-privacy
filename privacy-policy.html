@@ -2,106 +2,16 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - ReadOutLoud</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-            color: #333;
-            background: #fff;
-        }
-        h1 { color: #1a1a1a; border-bottom: 2px solid #4a90d9; padding-bottom: 10px; }
-        h2 { color: #2c3e50; margin-top: 30px; }
-        .effective-date { color: #666; font-size: 0.9em; margin-bottom: 30px; }
-        .section { margin-bottom: 25px; }
-        ul { margin-top: 10px; }
-        li { margin-bottom: 8px; }
-        .contact { background: #f5f5f5; padding: 15px; border-radius: 8px; margin-top: 30px; }
-        footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #666; font-size: 0.85em; text-align: center; }
-    </style>
+    <!--
+       The policy itself lives in index.html so that the bare directory URL resolves. This file
+       stays behind because the app links to it: privacy_url in every strings.xml points here,
+       and older installs will keep doing so. Redirect rather than duplicate the text.
+    -->
+    <link rel="canonical" href="https://nitram2345.github.io/readoutloud-privacy/">
+    <meta http-equiv="refresh" content="0; url=./">
 </head>
 <body>
-    <h1>Privacy Policy for ReadOutLoud</h1>
-    <p class="effective-date"><strong>Last updated:</strong> May 20, 2026</p>
-
-    <div class="section">
-        <h2>Introduction</h2>
-        <p>ReadOutLoud is an Android application that provides text-to-speech functionality for reading documents (PDF, DOCX, EPUB, ODT) aloud. This Privacy Policy explains how the app handles your data.</p>
-    </div>
-
-    <div class="section">
-        <h2>Data Collection</h2>
-        <p><strong>ReadOutLoud does not collect, store, or transmit any personal data to external servers.</strong></p>
-        <p>All processing happens entirely on your device. No information is sent to the app developer or any third party.</p>
-    </div>
-
-    <div class="section">
-        <h2>Local Data Storage</h2>
-        <p>The following data is stored <strong>locally on your device only</strong>:</p>
-        <ul>
-            <li><strong>Documents:</strong> Your PDF, DOCX, EPUB, and ODT files are accessed from local storage or cloud storage providers (via Android's Storage Access Framework) and processed locally. The app does not upload or copy your documents anywhere.</li>
-            <li><strong>Reading Position:</strong> The last read position is saved in SharedPreferences to resume reading where you left off.</li>
-            <li><strong>Settings:</strong> Your preferences (speech rate, volume, audio output selection) are stored locally in SharedPreferences.</li>
-            <li><strong>Temporary Cache:</strong> PDF files may be temporarily cached in the app's cache directory for rendering. This cache is cleared when the app is uninstalled.</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Permissions</h2>
-        <p>This app requests the following Android permissions:</p>
-        <ul>
-            <li><strong>Read External Storage (API &lt; 33):</strong> To access documents stored on your device for text extraction and speech synthesis.</li>
-            <li><strong>Foreground Service:</strong> To continue reading text aloud when the app is in the background or the screen is locked.</li>
-            <li><strong>Foreground Service Media Playback:</strong> To display media controls (play/pause) in the notification and on lock screen.</li>
-        </ul>
-        <p><strong>Note:</strong> On Android 10 and above, the app uses Android's Storage Access Framework, which gives you full control over which files to open. The app cannot access files you haven't explicitly selected.</p>
-    </div>
-
-    <div class="section">
-        <h2>Text-to-Speech</h2>
-        <p>ReadOutLoud uses the Android Text-to-Speech (TTS) engine provided by your device. The text from your documents is sent to this system service for speech synthesis. Depending on your device configuration, this may use:</p>
-        <ul>
-            <li>Google Text-to-Speech engine (may download language packs)</li>
-            <li>Device manufacturer's TTS engine</li>
-            <li>Other installed TTS engines</li>
-        </ul>
-        <p>ReadOutLoud has no control over the TTS engine's data handling. Please review the privacy policy of your device's TTS provider if concerned.</p>
-    </div>
-
-    <div class="section">
-        <h2>Third-Party Services</h2>
-        <p>This app does not integrate any third-party analytics, advertising, or tracking services. Specifically:</p>
-        <ul>
-            <li>No Google Analytics</li>
-            <li>No Firebase Analytics or Crashlytics</li>
-            <li>No advertising SDKs</li>
-            <li>No social media integrations</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Children's Privacy</h2>
-        <p>This app does not intentionally collect personal information from children under 13. Since the app does not collect any personal data whatsoever, this is not a concern.</p>
-    </div>
-
-    <div class="section">
-        <h2>Changes to This Policy</h2>
-        <p>We may update this Privacy Policy from time to time. The updated version will be effective immediately after being posted. We will notify users of any material changes via in-app notification or email.</p>
-    </div>
-
-    <!--div class="contact">
-        <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
-        <p><strong>Email:</strong> [your-email@example.com]<br>
-        <strong>Address:</strong> [your address, optional]</p>
-    </div-->
-
-    <footer>
-        <p>This Privacy Policy is compliant with Google Play Developer Policies and applicable data protection regulations.</p>
-    </footer>
+    <p>This page has moved to <a href="./">the ReadOutLoud Privacy Policy</a>.</p>
 </body>
 </html>
